@@ -1,4 +1,4 @@
-import { describe, it } from 'node:test';
+import { describe, it } from 'vitest';
 
 /**
  * Перша самостійна задача проєкту (картка P1-05).
